@@ -1,0 +1,140 @@
+.footer {
+  background: #e6f3fb;
+  color: #1A1A2E;
+  padding: 60px 0 30px;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: grid;
+  grid-template-columns: 2fr 1fr 2fr;
+  gap: 3rem;
+}
+
+.footer-brand-text {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #F47C20;
+}
+
+.footer-tagline {
+  font-size: 0.82rem;
+  color: #1A1A2E;
+  line-height: 1.6;
+  margin-top: 0.5rem;
+  max-width: 280px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 14px;
+  margin-top: 1rem;
+}
+
+.social-icons a {
+  color: #1A1A2E;
+  font-size: 1.1rem;
+  text-decoration: none;
+  transition: color 0.2s, transform 0.2s;
+  display: inline-block;
+}
+
+.social-icons a:hover {
+  color: #F47C20;
+  transform: translateY(-3px);
+}
+
+.footer-heading {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #1A1A2E;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 1rem;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li { margin-bottom: 8px; }
+
+.footer-links a {
+  color: #1A1A2E;
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover { color: #F47C20; }
+
+.footer-sub-desc {
+  font-size: 0.85rem;
+  color: #1A1A2E;
+  margin-bottom: 0.75rem;
+  line-height: 1.6;
+}
+
+.footer-subscribe {
+  display: flex;
+  margin-top: 0.75rem;
+}
+
+.footer-subscribe input {
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 36px 0 0 36px;
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  font-family: 'DM Sans', sans-serif;
+  outline: none;
+  flex: 1;
+  background: #fff;
+}
+
+.footer-subscribe button {
+  background: #F47C20;
+  border: none;
+  border-radius: 0 36px 36px 0;
+  padding: 10px 16px;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-size: 1rem;
+}
+
+.footer-subscribe button:hover { background: #d9690f; }
+
+/* Bottom Bar */
+.footer-bottom {
+  max-width: 1200px;
+  margin: 2.5rem auto 0;
+  padding: 1.25rem 1.5rem 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 0.78rem;
+  color: #1A1A2E;
+}
+
+.footer-legal {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.footer-bottom a {
+  color: #1A1A2E;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-bottom a:hover { color: #F47C20; }
+
+@media (max-width: 900px) {
+  .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
+}

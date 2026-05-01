@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700;800&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'DM Sans', sans-serif; color: #1A1A2E; overflow-x: hidden; }
+
+/* ── SHARED BUTTONS ── */
+.btn-teal {
+  background: #00A89C; color: #fff; border: none;
+  border-radius: 36px; font-weight: 600; padding: 11px 26px;
+  font-size: 0.9rem; cursor: pointer; text-decoration: none; display: inline-block;
+  transition: all 0.25s; font-family: 'DM Sans', sans-serif;
+}
+.btn-teal:hover { background: #008f84; transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,168,156,0.3); }
+
+.btn-outline {
+  background: transparent; color: #1A1A2E;
+  border: 2px solid #CBD5E1; border-radius: 36px;
+  font-weight: 600; padding: 11px 26px; font-size: 0.9rem;
+  cursor: pointer; text-decoration: none; display: inline-block;
+  transition: all 0.25s; font-family: 'DM Sans', sans-serif;
+}
+.btn-outline:hover { border-color: #0D1B3E; background: #0D1B3E; color: #fff; transform: translateY(-2px); }
+
+.btn-outline-white {
+  border: 2px solid rgba(255,255,255,0.5); color: #0D1B3E;
+  background: #fff; padding: 11px 26px; border-radius: 36px;
+  font-weight: 600; font-size: 0.9rem; text-decoration: none;
+  display: inline-block; transition: all 0.25s; margin-top: 1.5rem;
+  cursor: pointer; font-family: 'DM Sans', sans-serif;
+}
+.btn-outline-white:hover { background: rgba(255,255,255,0.15); color: #fff; border-color: #fff; transform: translateY(-2px); }
+
+.btn-card {
+  display: inline-block; background: #fff; color: #0D1B3E;
+  font-weight: 600; font-size: 0.82rem; padding: 8px 18px;
+  border-radius: 36px; margin-top: 16px; text-decoration: none; transition: all 0.2s; cursor: pointer;
+}
+.btn-card:hover { background: #F47C20; color: #fff; }
+
+/* ── SHARED SECTION TITLES ── */
+.section-title { font-size: clamp(1.6rem, 3.5vw, 2.5rem); font-weight: 400; line-height: 1.25; }
+.section-title strong { font-weight: 800; color: #0D1B3E; }
+.section-muted { font-size: 0.95rem; color: #6B7280; line-height: 1.7; margin-top: 0.75rem; }
